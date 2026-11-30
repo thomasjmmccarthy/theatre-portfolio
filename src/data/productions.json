@@ -81,8 +81,8 @@
     "writer": "Patrick Hamilton",
     "director": "Jonathan Pott-Negrine",
     "designers": [
-      {"role": "Designer", "name": "Bryon Fear"},
-      {"role": "Designer", "name": "Chaz Doyle"}
+      {"role": "Lighting Designer", "name": "Bryon Fear"},
+      {"role": "Set Designers", "name": "Chaz Doyle & Bryon Fear"}
     ],
     "company": null,
     "venue": "slt",
