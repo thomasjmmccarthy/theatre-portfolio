@@ -1,6 +1,24 @@
 [
 
   {
+    "hidden": true,
+    "upcoming": true,
+    "name": "Vulture",
+    "roles": ["Playwright", "Co-Director"],
+    "writer": "Thomas McCarthy",
+    "director": "Thomas McCarthy & Amy Vyskocil-Flint",
+    "company": "dark-slate",
+    "designers": [
+      { "role": "Sound Designer", "name": "Ben Farnham" },
+      { "role": "Composer", "name": "Christian Blandford" }
+    ],
+    "venue": null,
+    "year": "2027",
+    "photo": null,
+    "slug": "vulture"
+  },
+
+  {
     "upcoming": true,
     "name": "Holmes and The Ripper",
     "roles": ["Lighting Designer"],

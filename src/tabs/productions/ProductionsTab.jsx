@@ -19,12 +19,15 @@ export function ProductionsTab() {
 
   const filter = useMemo(() => pathname.replace(/^\/+/, '').split('/')[0] || '', [pathname]);
 
+  // Remove any productions with the 'hidden' flag
+  const visibleProductions = productions.filter((x) => !x.hidden);
+
   const filteredProductions = useMemo(() => {
 
-    if(filter === 'credits') return productions.filter((x) => !x.upcoming);
+    if(filter === 'credits') return visibleProductions.filter((x) => !x.upcoming);
 
     if(!(filter === 'other' || filter === 'upcoming')) {
-      return productions.filter((x) => {
+      return visibleProductions.filter((x) => {
         for(const r of x.roles) {
           if(categories[filter].roles.includes(r) && !x.upcoming) return true;
         }
@@ -33,7 +36,7 @@ export function ProductionsTab() {
     }
     else if(filter === 'other') {
       // Other filter: If one of the roles doesn't feature in any category
-      return productions.filter((x) => {
+      return visibleProductions.filter((x) => {
         for(const r of x.roles) {
           let isOther = true;
           for(const c of Object.keys(categories)) {
@@ -46,15 +49,15 @@ export function ProductionsTab() {
     }
     else {
       // Upcoming filter: only shows productions with the 'upcoming' flag
-      return productions.filter((x) => x.upcoming);
+      return visibleProductions.filter((x) => x.upcoming);
     }
-  }, [productions, filter])
+  }, [visibleProductions, filter])
 
   const [showUpcoming, setShowUpcoming] = useState(null);
 
   // If there are upcoming productions, show the 'Upcoming' filter.
   useEffect(() => {
-    const upcomingShows = productions.filter((x) => x.upcoming);
+    const upcomingShows = visibleProductions.filter((x) => x.upcoming);
     setShowUpcoming(upcomingShows.length ? true : false);
 
     if(filter === 'upcoming' && !upcomingShows.length) {
@@ -108,7 +111,7 @@ export function ProductionsTab() {
       <LayoutGroup>
         <div className='flex flex-col'>
         {
-          productions.map((p) => {
+          visibleProductions.map((p) => {
             const included = filteredProductions.includes(p);
             return (
               <ProductionItem key={p.slug} p={p} filter={filter} included={included} />
