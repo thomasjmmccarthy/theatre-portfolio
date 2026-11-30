@@ -48,53 +48,6 @@
       "h": 2560
     }
   ],
-  "black-mountain": [
-    {
-      "path": "/src/assets/galleries/black-mountain/01.jpg",
-      "w": 1697,
-      "h": 1273
-    },
-    {
-      "path": "/src/assets/galleries/black-mountain/02.jpg",
-      "w": 1643,
-      "h": 1232
-    },
-    {
-      "path": "/src/assets/galleries/black-mountain/03.jpg",
-      "w": 1305,
-      "h": 1740
-    },
-    {
-      "path": "/src/assets/galleries/black-mountain/04.jpg",
-      "w": 1586,
-      "h": 1189
-    },
-    {
-      "path": "/src/assets/galleries/black-mountain/05.jpg",
-      "w": 1024,
-      "h": 1365
-    },
-    {
-      "path": "/src/assets/galleries/black-mountain/06.jpg",
-      "w": 1820,
-      "h": 1365
-    },
-    {
-      "path": "/src/assets/galleries/black-mountain/07.jpg",
-      "w": 1820,
-      "h": 1365
-    },
-    {
-      "path": "/src/assets/galleries/black-mountain/08.jpg",
-      "w": 2048,
-      "h": 1365
-    },
-    {
-      "path": "/src/assets/galleries/black-mountain/09.jpg",
-      "w": 2048,
-      "h": 1365
-    }
-  ],
   "beautiful-thing": [
     {
       "path": "/src/assets/galleries/beautiful-thing/01.jpg",
@@ -140,6 +93,53 @@
       "path": "/src/assets/galleries/beautiful-thing/09.png",
       "w": 1280,
       "h": 963
+    }
+  ],
+  "black-mountain": [
+    {
+      "path": "/src/assets/galleries/black-mountain/01.jpg",
+      "w": 1697,
+      "h": 1273
+    },
+    {
+      "path": "/src/assets/galleries/black-mountain/02.jpg",
+      "w": 1643,
+      "h": 1232
+    },
+    {
+      "path": "/src/assets/galleries/black-mountain/03.jpg",
+      "w": 1305,
+      "h": 1740
+    },
+    {
+      "path": "/src/assets/galleries/black-mountain/04.jpg",
+      "w": 1586,
+      "h": 1189
+    },
+    {
+      "path": "/src/assets/galleries/black-mountain/05.jpg",
+      "w": 1024,
+      "h": 1365
+    },
+    {
+      "path": "/src/assets/galleries/black-mountain/06.jpg",
+      "w": 1820,
+      "h": 1365
+    },
+    {
+      "path": "/src/assets/galleries/black-mountain/07.jpg",
+      "w": 1820,
+      "h": 1365
+    },
+    {
+      "path": "/src/assets/galleries/black-mountain/08.jpg",
+      "w": 2048,
+      "h": 1365
+    },
+    {
+      "path": "/src/assets/galleries/black-mountain/09.jpg",
+      "w": 2048,
+      "h": 1365
     }
   ],
   "carousel": [
@@ -216,53 +216,6 @@
       "h": 2854
     }
   ],
-  "grave": [
-    {
-      "path": "/src/assets/galleries/grave/01.png",
-      "w": 704,
-      "h": 503
-    },
-    {
-      "path": "/src/assets/galleries/grave/02.png",
-      "w": 1280,
-      "h": 963
-    },
-    {
-      "path": "/src/assets/galleries/grave/03.png",
-      "w": 722,
-      "h": 962
-    },
-    {
-      "path": "/src/assets/galleries/grave/04.png",
-      "w": 722,
-      "h": 962
-    },
-    {
-      "path": "/src/assets/galleries/grave/05.png",
-      "w": 1280,
-      "h": 962
-    },
-    {
-      "path": "/src/assets/galleries/grave/06.png",
-      "w": 1280,
-      "h": 962
-    },
-    {
-      "path": "/src/assets/galleries/grave/07.png",
-      "w": 722,
-      "h": 962
-    },
-    {
-      "path": "/src/assets/galleries/grave/08.png",
-      "w": 728,
-      "h": 644
-    },
-    {
-      "path": "/src/assets/galleries/grave/09.jpeg",
-      "w": 747,
-      "h": 560
-    }
-  ],
   "growing-pains": [
     {
       "path": "/src/assets/galleries/growing-pains/01.jpg",
@@ -330,53 +283,6 @@
       "path": "/src/assets/galleries/im-not-here-right-now/05.jpg",
       "w": 3362,
       "h": 4482
-    }
-  ],
-  "mirror-circle": [
-    {
-      "path": "/src/assets/galleries/mirror-circle/01_opening.jpg",
-      "w": 3967,
-      "h": 2641
-    },
-    {
-      "path": "/src/assets/galleries/mirror-circle/02_doe.jpg",
-      "w": 2037,
-      "h": 2489
-    },
-    {
-      "path": "/src/assets/galleries/mirror-circle/03_station.jpg",
-      "w": 1222,
-      "h": 919
-    },
-    {
-      "path": "/src/assets/galleries/mirror-circle/04_zephyr.jpg",
-      "w": 2854,
-      "h": 4288
-    },
-    {
-      "path": "/src/assets/galleries/mirror-circle/05_blake.jpg",
-      "w": 2854,
-      "h": 4288
-    },
-    {
-      "path": "/src/assets/galleries/mirror-circle/08_tracker.jpg",
-      "w": 2854,
-      "h": 4288
-    },
-    {
-      "path": "/src/assets/galleries/mirror-circle/09_stab.jpg",
-      "w": 4288,
-      "h": 2854
-    },
-    {
-      "path": "/src/assets/galleries/mirror-circle/10.jpg",
-      "w": 1280,
-      "h": 962
-    },
-    {
-      "path": "/src/assets/galleries/mirror-circle/11.jpg",
-      "w": 722,
-      "h": 962
     }
   ],
   "things-i-know-to-be-true": [
@@ -466,6 +372,100 @@
       "path": "/src/assets/galleries/unspoken-dark-slate/12.JPG",
       "w": 1920,
       "h": 2560
+    }
+  ],
+  "grave": [
+    {
+      "path": "/src/assets/galleries/grave/01.png",
+      "w": 704,
+      "h": 503
+    },
+    {
+      "path": "/src/assets/galleries/grave/02.png",
+      "w": 1280,
+      "h": 963
+    },
+    {
+      "path": "/src/assets/galleries/grave/03.png",
+      "w": 722,
+      "h": 962
+    },
+    {
+      "path": "/src/assets/galleries/grave/04.png",
+      "w": 722,
+      "h": 962
+    },
+    {
+      "path": "/src/assets/galleries/grave/05.png",
+      "w": 1280,
+      "h": 962
+    },
+    {
+      "path": "/src/assets/galleries/grave/06.png",
+      "w": 1280,
+      "h": 962
+    },
+    {
+      "path": "/src/assets/galleries/grave/07.png",
+      "w": 722,
+      "h": 962
+    },
+    {
+      "path": "/src/assets/galleries/grave/08.png",
+      "w": 728,
+      "h": 644
+    },
+    {
+      "path": "/src/assets/galleries/grave/09.jpeg",
+      "w": 747,
+      "h": 560
+    }
+  ],
+  "mirror-circle": [
+    {
+      "path": "/src/assets/galleries/mirror-circle/01_opening.jpg",
+      "w": 3967,
+      "h": 2641
+    },
+    {
+      "path": "/src/assets/galleries/mirror-circle/02_doe.jpg",
+      "w": 2037,
+      "h": 2489
+    },
+    {
+      "path": "/src/assets/galleries/mirror-circle/03_station.jpg",
+      "w": 1222,
+      "h": 919
+    },
+    {
+      "path": "/src/assets/galleries/mirror-circle/04_zephyr.jpg",
+      "w": 2854,
+      "h": 4288
+    },
+    {
+      "path": "/src/assets/galleries/mirror-circle/05_blake.jpg",
+      "w": 2854,
+      "h": 4288
+    },
+    {
+      "path": "/src/assets/galleries/mirror-circle/08_tracker.jpg",
+      "w": 2854,
+      "h": 4288
+    },
+    {
+      "path": "/src/assets/galleries/mirror-circle/09_stab.jpg",
+      "w": 4288,
+      "h": 2854
+    },
+    {
+      "path": "/src/assets/galleries/mirror-circle/10.jpg",
+      "w": 1280,
+      "h": 962
+    },
+    {
+      "path": "/src/assets/galleries/mirror-circle/11.jpg",
+      "w": 722,
+      "h": 962
     }
   ]
 };

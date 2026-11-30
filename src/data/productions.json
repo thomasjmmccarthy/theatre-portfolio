@@ -41,7 +41,7 @@
   {
     "upcoming": true,
     "name": "Black Mountain",
-    "roles": ["Production Manager", "Lighting Designer"],
+    "roles": ["Lighting Designer"],
     "writer": "Brad Birch",
     "director": "Kurban Kassam",
     "designers": [
@@ -59,7 +59,12 @@
     "writer": "Andrew Bovell",
     "director": "Stephen Hayward",
     "designers": [
-      {"role": "Set Designer", "name": "Chaz Doyle"}
+      {"role": "Set Designer", "name": "Chaz Doyle"},
+      {"role": "Costume Designer", "name": "Florian Rey"},
+      {"role": "Sound Designers", "name": "Alana Street & Eugenie Aikens"}
+    ],
+    "cast": [
+      "Susanne Joseph", "David Wainwright", "Leonie Nicks", "Matilda Staples", "Sam Rattue", "Tabitha Milne"
     ],
     "company": null,
     "venue": "slt",
@@ -90,7 +95,7 @@
 
   {
     "name": "Black Mountain",
-    "roles": ["Production Manager", "Lighting Designer"],
+    "roles": ["Lighting Designer"],
     "writer": "Brad Birch",
     "director": "Kurban Kassam",
     "designers": [
